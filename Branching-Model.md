@@ -43,3 +43,10 @@ The overall flow of Gitflow is:
 * When the release branch is done it is merged into develop and master
 * If an issue in master is detected a hotfix branch is created from master
 * Once the hotfix is complete it is merged to both develop and master
+
+## Links
+
+https://nvie.com/posts/a-successful-git-branching-model/
+https://datasift.github.io/gitflow/IntroducingGitFlow.html
+https://blog.axosoft.com/gitflow/
+
